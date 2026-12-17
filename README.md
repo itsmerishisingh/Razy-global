@@ -1,29 +1,28 @@
-# RAZY — Global Offer (multi-page, separate files)
+# Razy-global
 
-Single HTML nahi — har page, har file alag hai:
+Source code of the RAZY studio website by [Rishi Singh](https://github.com/itsmerishisingh), live at [razy.isroot.in](https://razy.isroot.in).
 
-```
-razy-global-offer/
-├── index.html        ← Home (hero, ticker, explore, studio, CTA)
-├── services.html     ← Services + pricing (₹6,999)
-├── work.html         ← Work — 17 real projects + filters
-├── studio.html       ← Studio + toolkit / stack
-├── process.html      ← Process — 4 steps
-├── start.html        ← Start a project — brief builder
-├── faq.html          ← FAQ
-├── legal.html        ← Legal & Help (Privacy, Terms, Refunds, Help)
-├── css/
-│   └── style.css     ← shared styling (3D scroll included)
-├── js/
-│   └── script.js     ← shared: menu, filters, brief builder, 3D scroll
-├── images/
-│   ├── hero.svg
-│   ├── studio.svg
-│   └── icon.svg
-└── README.md
-```
+## About
 
-## Content
-- Services, 17 real projects, process, skills, brief builder, FAQ, Legal & Help
-- Starting price: ₹6,999 (Indian Rupees)
-- CTA: DM "BUILD" — @razyofficiall
+A multi-page static website — separate files for each page and asset, no single-file build. Editorial design with dark/light themes, responsive layout and SEO basics (meta tags, sitemap, structured data).
+
+## Structure
+
+- `index.html` — Home
+- `services.html` — Services
+- `work.html` — Work / projects
+- `studio.html` — Studio
+- `process.html` — Process
+- `start.html` — Start a project
+- `faq.html` — FAQ
+- `legal.html` — Legal & Help
+- `css/` · `js/` · `images/` — shared assets
+
+## Built with
+
+- HTML · CSS · JavaScript
+- Hosted on GitHub Pages
+
+## Author
+
+Rishi Singh — Ranchi, Jharkhand, India
